@@ -27,7 +27,7 @@
                     <article class="species-card">
                         <div class="species-media">
                             <span class="species-badge">Nativa · Fijadora de nitrógeno</span>
-                            <img src="{{ asset('img/Huizache.webp') }}" alt="Árbol de Huizache (Vachellia farnesiana)">
+                            <img src="{{ asset('img/huizache.webp') }}" alt="Árbol de Huizache (Vachellia farnesiana)">
                         </div>
                         <div class="species-body">
                             <h3>Huizache</h3>

@@ -82,10 +82,10 @@
             <p>Reforestar nuestro CBTA es sembrar bienestar, educación y un futuro más verde. Cada árbol plantado es una oportunidad para mejorar nuestro entorno y dejar una huella positiva en nuestra comunidad.</p>
 
             <div class="Cart" >
-                <a href="{{ route('inicio') }}" >Sé parte de la generación que inició este proyecto</a>
+                <a href="{{ route('Inicio') }}" >Sé parte de la generación que inició este proyecto</a>
             </div>
         </section>
     </main>
-    @include('partials.footer')
+    @include('partials.footer')git ls-files resources/views
 </body>
 </html>
