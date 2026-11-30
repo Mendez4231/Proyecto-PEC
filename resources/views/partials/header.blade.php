@@ -1,7 +1,7 @@
 <header class="main-header">
     <nav class="main-nav" aria-label="Navegación principal">
         <!-- Logo a la izquierda -->
-        <a href="{{ route('inicio') }}" class="nav-brand" aria-label="Ir al inicio">
+        <a href="{{ route('Inicio') }}" class="nav-brand" aria-label="Ir al inicio">
             <img src="{{ asset('img/logo-cbta35.svg') }}" alt="" class="nav-logo" width="48" height="48">
         </a>
 
