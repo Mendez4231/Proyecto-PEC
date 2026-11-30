@@ -4,8 +4,8 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('inicio');
-})->name('inicio');
+    return view('Inicio');
+})->name('Inicio');
 
 Route::get('/suelos', function () {
     return view('suelos');
